@@ -4,7 +4,7 @@ End-to-end analysis of about 100,000 orders from Olist, a Brazilian online marke
 
 ![Python](https://img.shields.io/badge/Python-pandas-blue) ![Streamlit](https://img.shields.io/badge/Streamlit-dashboard-FF4B4B) ![Plotly](https://img.shields.io/badge/Plotly-charts-3F4F75) ![Power BI](https://img.shields.io/badge/Power%20BI-guide-F2C811)
 
-**▶ Live dashboard:** *add your Streamlit link here after deploying (see below)*
+**▶ [Open the live dashboard](https://ecommerce-sales-analysis-wfnda8lkg55qvireinme8w.streamlit.app/)**
 
 ![Dashboard](images/dashboard_delivery.png)
 
@@ -79,7 +79,7 @@ To rebuild the model from scratch, download the raw data (see [`data/README.md`]
 
 1. Sign in at [share.streamlit.io](https://share.streamlit.io) with GitHub
 2. **Create app** → repository `thrupz01/ecommerce-sales-analysis`, branch `main`, main file `app/streamlit_app.py`
-3. Deploy, then paste the link at the top of this README
+3. Deploy. The live version is linked at the top of this README
 
 ## Project structure
 
